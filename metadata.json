@@ -1,0 +1,6 @@
+{
+  "name": "OmniSupport AI",
+  "description": "A feature-rich customer support chatbot built with Gemini 3.5, designed for order tracking, refund requests, complaints, and live escalations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

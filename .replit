@@ -1,0 +1,11 @@
+modules = ["python-3.10", "nodejs-18"]
+
+[run]
+# Run both the FastAPI backend (on port 8000) and Vite React app (on port 3000)
+command = "pip install -r requirements.txt && python3 main.py & npm run dev"
+
+[packager]
+language = "python3"
+
+[interpreter]
+powerupplayground = true
